@@ -8,4 +8,5 @@
   * **User stories:**
 
 `I can search for an outdoor attraction so I can decide where to go`
+
 `I can check the weather so I know whether it is safe or not to be outside`
