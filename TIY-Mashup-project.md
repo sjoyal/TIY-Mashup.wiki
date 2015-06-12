@@ -4,7 +4,8 @@
   * **APIs used:** _Google maps_ and _Dark Sky Forecast API_
   * **Plan:** Include minimal copy explaining purpose of site as well as two key features:
     * Map with nearby places search capability
-    * Weather data for surrounding areas(more research into the weather API is needed to know how this will be displayed
+    * Weather data for surrounding areas _additional research into the weather API is needed to know how this will be displayed_
+
   * **User stories:**
 
     `I can search for an outdoor attraction so I can decide where to go`
