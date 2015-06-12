@@ -5,6 +5,7 @@
   * **Plan:** Include minimal copy explaining purpose of site as well as two key features:
     * Map with nearby places search capability
     * Weather data for surrounding areas(more research into the weather API is needed to know how this will be displayed
-  * User stories include:
+  * **User stories:**
+
 `I can search for an outdoor attraction so I can decide where to go`
 `I can check the weather so I know whether it is safe or not to be outside`
