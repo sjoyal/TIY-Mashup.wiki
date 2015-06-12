@@ -11,3 +11,5 @@
     `I can search for an outdoor attraction so I can decide where to go`
 
     `I can check the weather so I know whether it is safe or not to be outside`
+   
+    `I can go to a page that motivates me to go outside and do things I would otherwise not do'
