@@ -1,1 +1,10 @@
 **Add User Stories Here**
+
+* Potential idea - Page dedicated to encouraging people to take part in outdoor activities at local theme parks?
+  * APIs used: Google maps and Dark Sky Forecast API
+  * Plan: Include minimal copy explaining purpose of site as well as two key features:
+    * Map with nearby places search capability
+    * Weather data for surrounding areas(more research into the weather API is needed to know how this will be displayed
+  * User stories include:
+`I can search for an outdoor attraction so I can decide where to go`
+`I can check the weather so I know whether it is safe or not to be outside`
