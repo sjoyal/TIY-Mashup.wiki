@@ -7,6 +7,6 @@
     * Weather data for surrounding areas(more research into the weather API is needed to know how this will be displayed
   * **User stories:**
 
-`I can search for an outdoor attraction so I can decide where to go`
+    `I can search for an outdoor attraction so I can decide where to go`
 
-`I can check the weather so I know whether it is safe or not to be outside`
+    `I can check the weather so I know whether it is safe or not to be outside`
