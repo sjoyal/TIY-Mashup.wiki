@@ -1,6 +1,6 @@
 **Add User Stories Here**
 
-* Potential idea - Page dedicated to encouraging people to take part in outdoor activities at local theme parks?
+1.) Potential idea - Page dedicated to encouraging people to take part in outdoor activities at local theme parks?
   * APIs used: Google maps and Dark Sky Forecast API
   * Plan: Include minimal copy explaining purpose of site as well as two key features:
     * Map with nearby places search capability
